@@ -1,0 +1,44 @@
+.stock-table-container {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+.stock-table-container span{
+  font-size: 30px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 10px;
+}
+.stock-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+  font-family: sans-serif;
+}
+
+.stock-table thead {
+  background: #1c1c1c;
+}
+
+.stock-table th,
+.stock-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.stock-table tbody tr:nth-child(even) {
+  background: #1a1a1a;
+}
+
+.stock-table tbody tr:hover {
+  background: #222;
+}
+
+.positive {
+  color: #4caf50;
+}
+
+.negative {
+  color: #f44336;
+}

@@ -1,0 +1,58 @@
+.header {
+background-color: #f9fafb;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 2rem;
+  border-bottom: 1px solid #30363d;
+}
+/*f9fafb*/
+.header img {
+  height: 40px; /* Small clean logo */
+  width: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.25rem;
+  
+  font-weight: bold;
+}
+
+.nav-links a {
+    color: #111827;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #58a6ff;
+}
+.search-bar{
+  height: 30px;
+}
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0 10px;
+  height: 36px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.95rem;
+  color: #111827;
+  width: 200px;
+}
+
+.search-bar input::placeholder {
+  color: #9ca3af;
+}
