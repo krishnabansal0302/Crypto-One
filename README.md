@@ -1,70 +1,93 @@
-# Getting Started with Create React App
+# 📈 Real-Time Stock Market Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A high-performance web application that provides real-time stock market data, interactive visualizations, and sentiment-driven financial news insights. Built with React and integrated with multiple APIs, this dashboard enables users to analyze market trends efficiently.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+* 📊 **Real-Time Market Data**
+  Integrated live stock prices using Finnhub API.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* 🔍 **Search & Filtering**
+  Dynamic search and filtering across 20+ stock tickers for quick access.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* 📈 **Interactive Data Visualization**
+  Visualized historical stock trends using Chart.js/D3.js for comparison and analysis.
 
-### `npm test`
+* 📰 **Live Financial News Feed**
+  Integrated Marketaux API to fetch global financial news.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* 🧠 **Sentiment Analysis**
+  Displayed sentiment-based insights from news articles for smarter decision-making.
 
-### `npm run build`
+* ⚡ **High Performance**
+  Optimized API calls and UI rendering to achieve **sub-200ms refresh latency**.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* **Frontend:** React.js
+* **Visualization:** Chart.js / D3.js
+* **APIs:**
 
-### `npm run eject`
+  * Finnhub API (Stock Market Data)
+  * Marketaux API (Financial News)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📷 Screenshots
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+<img width="1919" height="1079" alt="Screenshot 2026-03-25 181009" src="https://github.com/user-attachments/assets/e5be67a5-da4a-4cc9-9f46-20aaea5364d4" />
+<img width="1919" height="869" alt="Screenshot 2026-03-25 180933" src="https://github.com/user-attachments/assets/6d74dca5-dabc-4b47-8999-da6ba4abc5cc" />
+<img width="1915" height="867" alt="image" src="https://github.com/user-attachments/assets/8f578dc9-d480-4bbb-b972-bea37e499442" />
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
+## 🌐 Live Demo
+https://cryptone1.vercel.app/
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🚀 Getting Started
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Installation
 
-### Analyzing the Bundle Size
+```bash
+git clone https://github.com/your-username/stock-dashboard.git
+cd stock-dashboard
+npm install
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 📦 Build for Production
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm run build
+```
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🔮 Future Improvements
 
-### Deployment
+* Add user portfolio tracking
+* Implement watchlist feature
+* Advanced analytics (moving averages, indicators)
+* Authentication & personalization
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 👨‍💻 Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Krishna Bansal**
+GitHub: https://github.com/krishnabansal0302
+
+---
+
+
+
+This project is licensed under the MIT License.
